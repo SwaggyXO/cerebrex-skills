@@ -1,8 +1,8 @@
-![Cerebrex · Portable coding skills](cover.svg)
+![Cerebrex · Portable coding skills](cover.png)
 
-Your coding assistant can change halfway through a project. Your decisions can stay with the code.
+Cerebrex gives your coding assistants a shared way to plan changes, save progress and pick up unfinished work. Each skill is a Markdown file you can edit.
 
-Cerebrex is a small collection of instructions you can give a coding assistant. Pick the ones you want, edit them, and keep them in your project. You can [read every skill](skills) before you install anything.
+[Task Contract](skills/task-contract/SKILL.md) · [Handoff](skills/handoff/SKILL.md) · [Resume](skills/resume/SKILL.md) · [Install](#install-only-what-you-want)
 
 ## One bug, two assistants
 
@@ -19,6 +19,8 @@ You’re building a meeting app. Maya asks, “Who can send the slides?” The a
 > Save the plan and the two test cases for Monday.
 
 [Handoff](skills/handoff/SKILL.md) asks your assistant to write a project note. It follows your project’s existing convention or uses a section in `STATUS.md` at the project root.
+
+![From Friday to Monday](deck.png)
 
 **Monday morning** · You open the same project in a different tool.
 
